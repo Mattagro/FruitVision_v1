@@ -375,6 +375,14 @@ export const ManualView: React.FC<ManualViewProps> = ({ onNavigateTab }) => {
             </div>
 
             <div className="p-4 rounded-xl bg-slate-950 border border-slate-800 space-y-2 text-slate-300">
+              <span className="font-bold text-white text-xs block">Muestreo de color tocando la fruta (v2.4.6)</span>
+              <ul className="list-disc list-inside space-y-1 text-slate-400 pl-2">
+                <li>Toca una fruta en la foto del calibrador para tomar su color como referencia, sin ajustar los valores a mano.</li>
+                <li>El zoom del calibrador es propio, y la vista previa queda fija mientras ajustas.</li>
+              </ul>
+            </div>
+
+            <div className="p-4 rounded-xl bg-slate-950 border border-slate-800 space-y-2 text-slate-300">
               <span className="font-bold text-white text-xs block">¿Qué significa cada control si quieres afinarlo a mano?</span>
               <ul className="list-disc list-inside space-y-1 text-slate-400 pl-2">
                 <li><strong>Tono (Hue):</strong> Es la familia del color (ej. naranja o amarillo). Muévelo si tus frutas son más amarillas o más rojizas.</li>
@@ -529,7 +537,27 @@ export const ManualView: React.FC<ManualViewProps> = ({ onNavigateTab }) => {
               <span>¿Cómo sé que tengo la última versión de la app?</span>
             </h4>
             <p className="text-slate-300 leading-relaxed pl-6">
-              Mira el número de versión en el encabezado (ej. v2.3.3). Para actualizar: con internet, cierra la app por completo y ábrela dos veces. La versión usada en cada captura queda en la columna <em>App_Version</em>.
+              Mira el número de versión en el encabezado (ej. v2.4.7). Para actualizar: con internet, cierra la app por completo y ábrela dos veces. La versión usada en cada captura queda en la columna <em>App_Version</em>.
+            </p>
+          </div>
+
+          <div className="p-4 rounded-2xl bg-slate-900 border border-slate-800 space-y-2">
+            <h4 className="font-bold text-white text-xs flex items-center gap-2">
+              <HelpCircle className="w-4 h-4 text-amber-400" />
+              <span>¿El modelo YOLO sirve para mandarinas verdes?</span>
+            </h4>
+            <p className="text-slate-300 leading-relaxed pl-6">
+              El modelo incluido se entrenó con datos de kumquat y todavía no está validado en mandarinas verdes de tu huerto. Antes de usar sus cifras, cuenta a mano 20 a 30 árboles y compara con el conteo de la app (columna <em>Conteo_Manual_Ref</em>).
+            </p>
+          </div>
+
+          <div className="p-4 rounded-2xl bg-slate-900 border border-slate-800 space-y-2">
+            <h4 className="font-bold text-white text-xs flex items-center gap-2">
+              <HelpCircle className="w-4 h-4 text-amber-400" />
+              <span>¿Qué pasa si cambio de aplicación mientras cuento?</span>
+            </h4>
+            <p className="text-slate-300 leading-relaxed pl-6">
+              La app libera la cámara al salir de ella y la vuelve a pedir al regresar. Si la cámara no responde, aparece un aviso: cierra la app por completo y ábrela de nuevo.
             </p>
           </div>
 
